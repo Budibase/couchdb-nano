@@ -18,7 +18,7 @@
   ],
   "dependencies": {
     "@types/tough-cookie": "^4.0.2",
-    "axios": "1.22.0",
+    "axios": "^1.22.0",
     "http-cookie-agent": "^4.0.2",
     "node-abort-controller": "^3.0.1",
     "qs": "^6.11.0",
